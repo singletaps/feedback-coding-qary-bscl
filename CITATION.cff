@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use or reference this Lean 4 formalization, please cite it as below."
+type: software
+title: "Fixed-Length Feedback Coding: Exact q-ary List-Decoding Capacity (q >= 2L+1) and BSC Fixed-List Reliability Function (Lean 4 Formalization)"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/singletaps/feedback-coding-qary-bscl"
+authors:
+  - name: "singletaps"
+keywords:
+  - "Lean 4"
+  - "formal verification"
+  - "information theory"
+  - "noiseless feedback"
+  - "q-ary channel"
+  - "list decoding"
+  - "binary symmetric channel"
+  - "reliability function"
+  - "error exponent"
+abstract: >-
+  Self-contained Lean 4 (v4.36.0 / Mathlib v4.36.0) formalization establishing two
+  exact fixed-length noiseless-feedback coding theorems: (1) G5.Qary, the exact
+  adversarial feedback list-decoding capacity C_{q,L}(e) for every fixed list size
+  L >= 1 and alphabet size q >= 2L + 1, yielding in particular the complete non-binary
+  unique-decoding capacity curve C_q(e) for all q >= 3; and (2) G5.BSCL, the exact
+  positive-rate fixed-list feedback reliability function E_L(R, p) of BSC(p) for every
+  fixed L >= 1, 0 < p < 1/2, and 0 < R < 1 - h_2(p), proving equality of average-error
+  and maximal-error exponents E_{avg,L}(R, p) = E_{max,L}(R, p) together with a
+  sharpened 1/W finite-blocklength converse prefactor. Verified with zero sorry, zero
+  warnings (--wfail), standard axioms only [propext, Classical.choice, Quot.sound],
+  full Lean kernel declaration replay (47 modules, 1,967 declarations), and 94
+  independent exact small-parameter dynamic-programming checks.

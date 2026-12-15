@@ -1,0 +1,41 @@
+{
+  "upload_type": "software",
+  "title": "Fixed-Length Feedback Coding: Exact q-ary List-Decoding Capacity (q >= 2L+1) and BSC Fixed-List Reliability Function (Lean 4 Formalization)",
+  "creators": [
+    {
+      "name": "singletaps"
+    }
+  ],
+  "description": "Self-contained Lean 4 (v4.36.0 / Mathlib v4.36.0) formalization establishing two exact fixed-length noiseless-feedback coding theorems: (1) G5.Qary, the exact adversarial feedback list-decoding capacity C_{q,L}(e) for every fixed list size L >= 1 and alphabet size q >= 2L + 1, yielding in particular the complete non-binary unique-decoding capacity curve C_q(e) for all q >= 3; and (2) G5.BSCL, the exact positive-rate fixed-list feedback reliability function E_L(R, p) of BSC(p) for every fixed L >= 1, 0 < p < 1/2, and 0 < R < 1 - h_2(p), proving equality of average-error and maximal-error exponents E_{avg,L}(R, p) = E_{max,L}(R, p) together with a sharpened 1/W finite-blocklength converse prefactor. Verified with zero sorry, zero compiler warnings (--wfail), standard axioms only [propext, Classical.choice, Quot.sound], full Lean kernel declaration replay (47 modules, 1,967 declarations), and 94 independent exact small-parameter checks.",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "information theory",
+    "noiseless feedback",
+    "q-ary channel",
+    "list decoding",
+    "binary symmetric channel",
+    "reliability function",
+    "error exponent"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/singletaps/feedback-coding-qary-bscl",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25222511",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25222518",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

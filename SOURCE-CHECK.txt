@@ -1,0 +1,12 @@
+G5 source checks
+47 local library modules, including all 23 bundled base modules
+All 23 base modules byte-identical to the reviewed BscFeedbackReliability and FeedbackListDecoding libraries
+All 49 Lean files including Audit.lean and Replay.lean byte-identical to the fresh validation run
+The same lean-toolchain, lakefile.toml, lake-manifest.json and verify.sh used in that run
+UTF-8, LF, final newline, no tabs or trailing whitespace, Lean source lines at most 100 characters
+Zero standalone occurrences of sorry, sorryAx, admit, axiom, native_decide, unsafe, implemented_by,
+extern, admitAx, trustCompiler or ofReduceBool in the Lean files
+All 41 G5 theorem declarations matched their named axiom reports
+All local Markdown links resolved
+Independent finite-case output reproduced byte for byte
+PASS

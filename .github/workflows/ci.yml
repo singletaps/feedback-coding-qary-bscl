@@ -1,0 +1,24 @@
+name: Verify Lean 4 Formalization & Small-Case Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lean4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan and Lean 4 toolchain
+        run: |
+          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Fetch Mathlib cache
+        run: lake exe cache get G5
+      - name: Staged build (--wfail), axiom audit, and kernel replay
+        run: bash verify.sh --staged
+      - name: Verify independent exact finite-parameter checks
+        run: python3 check_small.py
+      - name: Verify SHA256SUMS manifest
+        run: sha256sum -c SHA256SUMS
