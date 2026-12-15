@@ -1,5 +1,6 @@
 # Fixed-Length Feedback Coding: $q$-ary List-Decoding Capacity ($q \ge 2L+1$) and BSC Fixed-List Reliability Function
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25229881.svg)](https://doi.org/10.5281/zenodo.25229881)
 [![Verify Lean 4 Formalization & Small-Case Checks](https://github.com/singletaps/feedback-coding-qary-bscl/actions/workflows/ci.yml/badge.svg)](https://github.com/singletaps/feedback-coding-qary-bscl/actions/workflows/ci.yml)
 
 Two self-contained Lean 4 developments on fixed-length channel coding with strict causal noiseless output feedback, extending our earlier binary formalizations ([`bsc-feedback-reliability`](https://github.com/singletaps/bsc-feedback-reliability) · [DOI: 10.5281/zenodo.25222511](https://doi.org/10.5281/zenodo.25222511) and [`feedback-list-decoding`](https://github.com/singletaps/feedback-list-decoding) · [DOI: 10.5281/zenodo.25222518](https://doi.org/10.5281/zenodo.25222518)). See the [Chinese mathematical report (`研究说明.md`)](研究说明.md) for full derivations, proof outlines, parameter restrictions, and literature comparison.
